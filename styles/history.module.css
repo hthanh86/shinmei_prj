@@ -1,0 +1,155 @@
+/* ===== History / Timeline ===== */
+
+.history {
+  padding: 48px 0;
+}
+
+.historyTitle {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 20px;
+  color: #1aa34a;
+}
+
+.timeline {
+  position: relative;
+  width: min(960px, 92%);
+  margin: 0 auto;
+  padding-left: 84px;         /* 左の月ラベル用スペース */
+}
+
+/* 縦ライン */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #169c3e;
+  border-radius: 2px;
+  opacity: 0.9;
+}
+
+/* 年ブロック */
+.yearBlock {
+  position: relative;
+  margin: 28px 0 36px;
+}
+
+/* 年バッジ */
+.yearBadge {
+  font-size: 28px;
+  font-weight: 800;
+  color: #19a344;
+  margin: 0 0 12px 0;
+}
+
+/* UL リセット */
+.items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 1項目（左: 月 / 右: 本文） */
+.item {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  margin-bottom: 20px;
+  scroll-margin-top: 88px; /* アンカー時の余白 */
+}
+
+/* 左カラム：月 */
+.month {
+  text-align: right;
+  white-space: nowrap;
+  color: #5b7067;
+  padding-top: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* 右カラム：共通カード（リンク/非リンク共通の“座布団”） */
+.contentCard {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  background: #f8faf8;
+  border-radius: 16px;
+  border: 1px solid #e6eee9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+  text-decoration: none;        /* aタグでも下線を出さない */
+  color: inherit;
+  transition: transform .06s ease, box-shadow .16s ease, background-color .16s ease;
+}
+
+/* 本文テキスト */
+.contentCard .content,
+.contentCard {
+  color: #222;
+  line-height: 1.6;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-align: left;
+}
+
+/* ============================
+   リンク項目だけ“背景で”差をつける
+   ============================ */
+/* タグ名に依存せず、href属性の有無で判定 */
+.contentCard[href]{
+  position: relative;
+  background: #f2fff4;          /* 薄い緑 */
+  border: 1px solid #cfead6;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  transition: background-color .16s ease, box-shadow .16s ease, transform .06s ease;
+}
+
+/* 左側アクセントバー（任意） */
+.contentCard[href]::before{
+  content:"";
+  position:absolute;
+  left:0; top:0; bottom:0;
+  width:4px;
+  background:#13a10e;
+  border-top-left-radius:16px;
+  border-bottom-left-radius:16px;
+  opacity:.55;
+  transition: opacity .15s ease;
+}
+
+/* ホバー時の変化（文字色は変えない） */
+.contentCard[href]:hover{
+  background:#e8f9ec;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  transform: translateY(-1px);
+}
+.contentCard[href]:hover::before{
+  opacity:1;
+}
+
+/* --- スマホ最適化 --- */
+@media (max-width: 768px) {
+  .timeline {
+    width: 90%;
+    padding-left: 68px;
+  }
+  .timeline::before {
+    left: 12px;
+  }
+  .item {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+  .month {
+    font-size: 0.9rem;
+    min-width: 60px;
+  }
+  .yearBadge {
+    font-size: 26px;
+  }
+}

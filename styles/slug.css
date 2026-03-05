@@ -1,5 +1,4 @@
-/* reset系 & ヘッダー & フッター & 基本テキストだけ残す */
-
+/* reset系 & ヘッダー & フッター & 基本テキスト */
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -43,12 +42,14 @@ q::before, q::after {
 table {
   border-collapse: collapse;
   border-spacing: 0;
+  padding-top: 1vh;
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+/* ヘッダー */
 .fixed-header {
   position: fixed;
   top: 0;
@@ -60,7 +61,7 @@ html {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 52vw;  
+  gap: 52vw;
   padding: 0 2rem;
   box-shadow: 0 2px 5px rgba(0,0,0,0.2);
   z-index: 1000;
@@ -81,61 +82,30 @@ h1 {
   line-height: 1.25;
 }
 
+/* フッター */
 .footer {
   background-color: green;
   color: white;
   padding: 2rem;
 }
 
-.footer-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 2rem;
+/* ===== 追加: 上のめり込み解消 ===== */
+:root {
+  --header-h: 72px; /* 実際のヘッダー高さに合わせて調整 */
+  --content-gap: 16px; /* ヘッダーと内容の間の余白 */
 }
 
-.footer-left {
-  display: flex;
-  flex-direction: row; 
-  gap: 1rem;
-  flex-wrap: wrap;
-  flex: 1 1 700px;
+/* ヘッダーのすぐ後の main に余白をつける */
+.fixed-header ~ main {
+  margin-top: calc(var(--header-h) + var(--content-gap)) !important;
 }
 
-.footer-left iframe {
-  flex: 1 1 300px;
-  height: 300px;
-  border: 0;
+/* 保険: mainの直下でなくても効くように */
+.container,
+.service-detail {
+  margin-top: calc(var(--header-h) + var(--content-gap)) !important;
 }
 
-.footer-right {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  flex: 1 1 300px;
-}
-
-.footer-right p {
-  margin: 0.5rem 0;
-}
-
-.company-name {
-  font-size: 180%;
-  font-weight: 800;
-}
-
-@media (max-width: 768px) {
-  .footer-container {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .footer-left,
-  .footer-right {
-    width: 100%;
-  }
-
-  .footer-right p {
-    text-align: center;
-  }
+@media (max-width: 600px) {
+  :root { --header-h: 64px; }
 }

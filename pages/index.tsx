@@ -341,8 +341,8 @@ export default function Home() {
               ></iframe>
             </div>
             <div className="map-container">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3715.7406250785193!2d105.6244308!3d21.360723699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3134e5b7010f4aeb%3A0x964405e741844345!2zQ8O0bmcgdHkgQ1AgU-G6o24geHXhuqV0IFRo4budaSB0cmFuZyBDYW8gY-G6pXAgR2lvdmFubmk!5e0!3m2!1sja!2s!4v1772160707840!5m2!1sja!2s"
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14862.962469877379!2d105.62443100000002!3d21.360724!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3134e5b7010f4aeb%3A0x964405e741844345!2zQ8O0bmcgdHkgQ1AgU-G6o24geHXhuqV0IFRo4budaSB0cmFuZyBDYW8gY-G6pXAgR2lvdmFubmk!5e0!3m2!1sja!2sus!4v1779684228778!5m2!1sja!2sus"
                 width="400"
                 height="335"
                 allowFullScreen

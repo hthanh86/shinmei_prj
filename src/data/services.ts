@@ -20,7 +20,9 @@ export type Block =
   | { type: "gallery"; title?: string; images: Img[]; layout?: "grid" | "vertical-center" }
   | { type: "embed"; url: string; title?: string }
 
-  | { type: "video-gallery"; title?: string; videos: VideoItem[] };
+  | { type: "video-gallery"; title?: string; videos: VideoItem[] }
+
+  | { type: "pdf"; src: string; download?: string };
 
 export type ServicePage = {
   slug: string;    
@@ -369,6 +371,72 @@ export const SERVICES: ServicePage[] = [
           { file: "20250316.jpg", caption: "2025年3月16日" },
           { file: "20250629.jpg", caption: "2025年6月29日" },
         ],
+      },
+    ],
+  },
+
+  {
+    slug: "elevator",
+    blocks: [
+      { type: "hero", title: "エレベーター販売実績" },
+      { type: "text", html: "" },
+      {
+        type: "gallery",
+        layout: "grid",
+        images: [
+          { file: "F1.jpg", caption: "" },
+          { file: "F2.jpg", caption: "" },
+          { file: "F3.jpg", caption: "" },
+          { file: "F4.jpg", caption: "" },
+          { file: "F5.jpg", caption: "" },
+          { file: "F6.jpg", caption: "" },
+          { file: "F7.jpg", caption: "" },
+          { file: "F8.jpg", caption: "" },
+          { file: "F9.jpg", caption: "" },
+          { file: "F10.jpg", caption: "" },
+          { file: "F11.jpg", caption: "" },
+          { file: "F12.jpg", caption: "" },
+          { file: "F13.jpg", caption: "" },
+          { file: "F14.jpg", caption: "" },
+          { file: "F15.jpg", caption: "" },
+          { file: "F16.jpg", caption: "" },
+          { file: "F17.jpg", caption: "" },
+          { file: "F18.jpg", caption: "" },
+          { file: "F19.jpg", caption: "" },
+          { file: "F20.jpg", caption: "" },
+          { file: "F21.jpg", caption: "" },
+          { file: "F22.jpg", caption: "" },
+          { file: "F23.jpg", caption: "" },
+          { file: "F24.jpg", caption: "" },
+          { file: "F25.jpg", caption: "" },
+          { file: "F26.jpg", caption: "" },
+          { file: "F27.jpg", caption: "" },
+          { file: "F28.jpg", caption: "" },
+          { file: "F29.jpg", caption: "" },
+          { file: "F30.jpg", caption: "" },
+          { file: "F31.jpg", caption: "" },
+          { file: "F32.jpg", caption: "" },
+          { file: "F33.jpg", caption: "" },
+          { file: "F34.jpg", caption: "" },
+          { file: "F35.jpg", caption: "" },
+          { file: "F36.jpg", caption: "" },
+          { file: "F37.jpg", caption: "" },
+          { file: "F38.jpg", caption: "" },
+          { file: "F39.jpg", caption: "" },
+          { file: "F40.jpg", caption: "" },
+          { file: "F41.jpg", caption: "" },
+          { file: "F42.jpg", caption: "" },
+          { file: "F43.jpg", caption: "" },
+          { file: "F44.jpg", caption: "" },
+        ],
+      },
+      { type: "text", html: "" },
+      {
+        type: "pdf",
+
+        src: "/pdfs/BLT Passenger Lift - 2026.pdf#zoom=50",
+
+        download: "/pdfs/BLT Passenger Lift - 2026.pdf",
       },
     ],
   },

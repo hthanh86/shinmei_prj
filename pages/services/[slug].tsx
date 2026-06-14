@@ -215,6 +215,49 @@ function BlockView({ block, slug }: { block: Block; slug: string }) {
     );
   }
 
+  if (block.type === "pdf") {
+  return (
+    <div className="pdfWrap">
+      <object
+        data={block.src}
+        type="application/pdf"
+        className="pdfFrame"
+      >
+        <p>
+          PDFを表示できない環境です。
+          <a href={block.download || block.src} download>
+            こちらからダウンロード
+          </a>
+          してください。
+        </p>
+      </object>
+
+      <style jsx>{`
+        .pdfWrap {
+          width: 100%;
+          max-width: 1200px;
+          margin: 40px auto 0;
+        }
+
+        .pdfFrame {
+          display: block;
+          width: 100%;
+          height: 100vh;
+          min-height: 900px;
+          border: none;
+        }
+
+        @media (max-width: 768px) {
+          .pdfFrame {
+            height: 80vh;
+            min-height: 600px;
+          }
+        }
+      `}</style>
+    </div>
+  );
+}
+
   return null;
 }
 

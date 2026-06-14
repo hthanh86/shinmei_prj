@@ -111,7 +111,12 @@ export const HISTORY: HistoryBlock[] = [
     items: [
       { month: "1月", html: "経営コンサルタンとのライセンス取得。",},
       { html: "OHARA PRESS VIETNAM  FACTORYADVISER就任。"},
-      { month: "2月", html: "工場をヴィンフックに移転",},
+      { month: "2月", html: "工場移転ビンフック→Binh Xuyenビンスエンへ移転",},
+      { month: "3月", html: "エレベーター販売協力開始📷️", slug:"elevator", },
+      {html: "日本品質靴下のOEM製造販売",},
+      {html: "ソファーフレーム 金属加工と粉体塗装(日系ブランド)",},
+      {html: "クッション用　羽毛充填製造 (日系ブランド)",},
+      {html: "電気バイクフレーム→完成品まで製         作開始",},
     ],
 },
 ];
@@ -213,6 +218,8 @@ export const HISTORY_VN: HistoryBlock[] = [
     year: 2026,
     items: [
       { month: "Tháng 1", html: "Nhận giấy phép tư vấn quản lý doanh nghiệp. Nhậm chức CỐ VẤN NHÀ MÁY OHARA PRESS VIETNAM.",},
+      { month: "Tháng 2", html: "Chuyển nhà máy từ Vĩnh Phúc →  Đường 310 - Sơn Bi - Bình Xuyên - Phú Thọ.", },
+      { month: "Tháng 3", html: "Bắt đầu hợp tác bán hàng thang máy.📷️", slug: "elevator"},
     ],
   },
 ];

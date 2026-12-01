@@ -38,3 +38,29 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+
+
+## deploy
+Sau khi chỉnh sửa xong, hãy thực hiện các bước sau để xuất bản (deploy) lên Netlify.
+
+[Bước 1: Build (Xuất dữ liệu)]
+
+Chạy lệnh sau trong Terminal:
+
+npm run build
+
+Nếu không có lỗi xảy ra là thành công. Một thư mục mới tên là "out" sẽ được tạo ra (hoặc cập nhật) bên trong thư mục dự án.
+Lưu ý: Thư mục "out" này chứa toàn bộ dữ liệu của trang web để công khai.
+
+[Bước 2: Tải lên Netlify]
+
+Đăng nhập vào Netlify ( https://app.netlify.com/ ) trên trình duyệt và mở màn hình quản trị của trang Shinmei.
+
+Mở tab "Deploys".
+
+Bạn sẽ thấy một khu vực có dòng chữ "Drag and drop your site output folder here".
+
+Kéo và thả toàn bộ thư mục "out" vừa tạo vào khu vực đó.
+Lưu ý: Hãy kéo cả thư mục, không phải kéo các tệp tin bên trong.
+
+Khi quá trình tải lên hoàn tất và hiển thị chữ "Published" là bạn đã xuất bản thành công.

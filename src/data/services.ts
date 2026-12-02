@@ -17,7 +17,7 @@ export type Block =
   | { type: "text"; html: string }
   | { type: "image"; image: Img }
 
-  | { type: "gallery"; title?: string; images: Img[]; layout?: "grid" | "vertical-center" }
+  | { type: "gallery"; title?: string; images: Img[]; layout?: "grid" | "vertical-center"; fit?: "contain" | "cover" }
   | { type: "embed"; url: string; title?: string }
 
   | { type: "video-gallery"; title?: string; videos: VideoItem[] }
@@ -367,6 +367,7 @@ export const SERVICES: ServicePage[] = [
       {
         type: "gallery",
         layout: "grid",
+        fit: "cover",
         images: [
           { file: "20140316.jpg", caption: "2014年3月16日" },
           { file: "20150426.jpg", caption: "2015年4月26日" },

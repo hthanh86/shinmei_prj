@@ -168,7 +168,7 @@ function BlockView({ block, slug }: { block: Block; slug: string }) {
     if (layout === "vertical-center") {
       return <VerticalGallery slug={slug} images={g.images} />;
     }
-    return <GridGallery slug={slug} images={g.images} />;
+    return <GridGallery slug={slug} images={g.images} fit={g.fit} />;
   }
 
   if (block.type === "video-gallery") {
@@ -323,9 +323,11 @@ function VideoGallery({ videos, title }: { videos: VideoItem[]; title?: string }
 function GridGallery({
   slug,
   images,
+  fit = "contain",
 }: {
   slug: string;
   images: { file: string; caption?: string; aspectRatio?: number; width?: string }[];
+  fit?: "contain" | "cover";
 }) {
   return (
     <>
@@ -346,7 +348,7 @@ function GridGallery({
                 fill
                 sizes="(max-width: 1200px) 50vw, 25vw"
                 // ▼▼▼ ここを変更： cover から contain へ ▼▼▼
-                style={{ objectFit: "contain" }}
+                style={{ objectFit: fit }}
                 priority={i < 2}
               />
             </div>

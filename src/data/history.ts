@@ -117,6 +117,12 @@ export const HISTORY: HistoryBlock[] = [
       {html: "ソファーフレーム 金属加工と粉体塗装(日系ブランド)",},
       {html: "クッション用　羽毛充填製造 (日系ブランド)",},
       {html: "電気バイクフレーム→完成品まで製         作開始",},
+      { month: "5月", html: "日本品質OEM靴下販売（スポーツ、カジュアル）",},
+      { month: "6月", html: "AIKO SPRING CO.,LTD 業務提携", slug: "vietnam-business", hash: "spring" },
+      { month: "7月", html: "商材追加　手すり、ノンスリップ、緩衝保護材、コーナーガード",},
+      { month: "8月", html: "SDS CONSULTING CO.,LTD 業務提携（ライセンス、労働、人事、会計、税務について法律顧問）",},
+      { month: "9月", html: "駒澤大学よりベトナムSHINMEI工場視察",},
+      { month: "10月", html: "AKS顧問就任", slug: "https://aksvina.com.vn/" },
     ],
 },
 ];

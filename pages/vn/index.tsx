@@ -15,6 +15,7 @@ const partners = [
   { id: "napaco", name: "Napaco", logo: "/pictures/napaco.png", link: "https://www.napaco.com.vn/" },
   { id: "sti", name: "STI", logo: "/pictures/stivn.png", link: "https://stivietnam.com/" },
   { id: "Ohara", name: "OharaPress", logo: "/pictures/ohara-press.png", link: "http://www.oharavietnam.com/" },
+  { id: "aks", name: "AKS VINA", logo: "/pictures/aks.png",              link: "https://aksvina.com.vn/" },
 ];
 
 export default function Home() {

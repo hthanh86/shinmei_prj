@@ -117,7 +117,7 @@ export default function ServicePageView({ page }: { page: ServicePage }) {
 function BlockView({ block, slug }: { block: Block; slug: string }) {
   if (block.type === "hero") {
     return (
-      <section style={{ marginBottom: 24 }}>
+      <section id={(block as any).id} style={{ marginBottom: 24 }}>
         <h2>{(block as any).title}</h2>
         {(block as any).subtitle && (
           <p style={{ opacity: 0.8, marginBottom: 16 }}>{(block as any).subtitle}</p>

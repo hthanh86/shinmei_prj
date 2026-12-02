@@ -13,7 +13,7 @@ export type VideoItem = {
 };
 
 export type Block =
-  | { type: "hero"; title: string; subtitle?: string; image?: Img }
+  | { type: "hero"; id?: string; title: string; subtitle?: string; image?: Img }
   | { type: "text"; html: string }
   | { type: "image"; image: Img }
 
@@ -43,6 +43,13 @@ export const SERVICES: ServicePage[] = [
           { file: "optimised-transport-pallet2.jpg", caption: "" },
           { file: "optimised-transport-pallet3.jpg", caption: "" },
           { file: "optimised-transport-pallet4.jpg", caption: "" },
+         
+          { file: "optimised-transport-pallet5.jpg", caption: "タイヤ運搬用折り畳みパレット" },
+          { file: "optimised-transport-pallet6.jpg", caption: "" },
+          { file: "optimised-transport-pallet7.jpg", caption: "" },
+          { file: "optimised-transport-pallet8.jpg", caption: "" },
+          { file: "optimised-transport-pallet9.jpg", caption: "" },
+
           { file: "optimised-mold-pallet.jpg", caption: "専用金型用棚" },
           { file: "optimised-mold-pallet2.jpg", caption: "" },
           { file: "optimised-mold-pallet3.jpg", caption: "" },
@@ -208,7 +215,7 @@ export const SERVICES: ServicePage[] = [
       },
       { type: "hero", title: "ウェディング、アイドルドレス製作" },
       {
-        title: "ウェディング、アイドルドレス製作",
+        title: "",
         type: "gallery",
         layout: "grid",
         images: [
@@ -218,24 +225,17 @@ export const SERVICES: ServicePage[] = [
           { file: "store2.jpg", aspectRatio: 1.77 },
         ],
       },
-      // ▼▼▼ AGV/AMR 動画ギャラリー ▼▼▼
+
+      { type: "hero", id: "spring", title: "SPRING" },
       {
-        type: "video-gallery",
-        title: "AGV/AMR",
-        videos: [
-          { url: "https://www.youtube.com/embed/LJ8mtcCF6sQ", title: "昇降機" },
-          { url: "https://www.youtube.com/embed/hY6AvzYQRsE", title: "" },
-          { url: "https://www.youtube.com/embed/vWNxGB2_s1Q", title: "四国電線" },
-          { url: "https://www.youtube.com/embed/ekkJUfq7vkc", title: "" },
-          { url: "https://www.youtube.com/embed/NiO5nYwsfjc", title: "" },
-          { url: "https://www.youtube.com/embed/XXVEJ9meOag", title: "" },
-          { url: "https://www.youtube.com/embed/GGAnVIMSs0Y", title: "" },
-          { url: "https://www.youtube.com/embed/2gBzxSWlcNs", title: "" },
-          { url: "https://www.youtube.com/embed/SBFCABq4-CI", title: "" },
-          { url: "https://www.youtube.com/embed/B9aAfaFSZkU", title: "" },
-          { url: "https://www.youtube.com/embed/d6hTG669Pf0", title: "S上部" },
+        title: "",
+        type: "gallery",
+        layout: "grid",
+        images: [
+          { file: "spring.jpg", aspectRatio: 1.77 },
         ],
       },
+
       { type: "hero", title: "バイオガスプロジェクト" },
       {
         title: "バイオガスプロジェクト",
@@ -251,6 +251,30 @@ export const SERVICES: ServicePage[] = [
           { file: "bio7.jpg", aspectRatio: 1.28 },
           { file: "bio8.jpg", aspectRatio: 1.28 },
 
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: "agv-amr",
+    blocks: [
+      { type: "hero", title: "AGV/AMR" },
+      {
+        type: "video-gallery",
+        title: "AGV/AMR",
+        videos: [
+          { url: "https://www.youtube.com/embed/LJ8mtcCF6sQ", title: "昇降機" },
+          { url: "https://www.youtube.com/embed/hY6AvzYQRsE", title: "" },
+          { url: "https://www.youtube.com/embed/vWNxGB2_s1Q", title: "四国電線" },
+          { url: "https://www.youtube.com/embed/ekkJUfq7vkc", title: "" },
+          { url: "https://www.youtube.com/embed/NiO5nYwsfjc", title: "" },
+          { url: "https://www.youtube.com/embed/XXVEJ9meOag", title: "" },
+          { url: "https://www.youtube.com/embed/GGAnVIMSs0Y", title: "" },
+          { url: "https://www.youtube.com/embed/2gBzxSWlcNs", title: "" },
+          { url: "https://www.youtube.com/embed/SBFCABq4-CI", title: "" },
+          { url: "https://www.youtube.com/embed/B9aAfaFSZkU", title: "" },
+          { url: "https://www.youtube.com/embed/d6hTG669Pf0", title: "S上部" },
         ],
       },
     ],
@@ -338,7 +362,7 @@ export const SERVICES: ServicePage[] = [
   {
     slug: "volunteering",
     blocks: [
-      { type: "hero", title: "ボランティア活動" },
+      { type: "hero", title: "ボランティア活動", subtitle: "文廟（Van Mieu）ボランティア活動、毎週日曜日8時～" },
       { type: "text", html: "文廟ゴミ拾い" },
       {
         type: "gallery",
@@ -370,6 +394,9 @@ export const SERVICES: ServicePage[] = [
           { file: "20241201.jpg", caption: "2024年12月1日" },
           { file: "20250316.jpg", caption: "2025年3月16日" },
           { file: "20250629.jpg", caption: "2025年6月29日" },
+          { file: "20250629.jpg", caption: "2025年6月29日" },
+          { file: "20260615.jpg", caption: "2026年6月15日" },
+          { file: "20260920.jpg", caption: "2026年9月20日" },
         ],
       },
     ],
@@ -429,14 +456,6 @@ export const SERVICES: ServicePage[] = [
           { file: "F43.jpg", caption: "" },
           { file: "F44.jpg", caption: "" },
         ],
-      },
-      { type: "text", html: "" },
-      {
-        type: "pdf",
-
-        src: "/pdfs/BLT Passenger Lift - 2026.pdf#zoom=50",
-
-        download: "/pdfs/BLT Passenger Lift - 2026.pdf",
       },
     ],
   },

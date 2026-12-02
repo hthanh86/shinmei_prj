@@ -63,7 +63,7 @@ export const SERVICES_JP: Service[] = [
   {
     id: "automatic-transport-device",
     title: "AGV/AMR・IOT/MES",
-    link: "https://stivietnam.com/",
+    link: "/services/agv-amr",
     image: "/pictures/services/agv.jpg",
   },
   {
@@ -84,6 +84,6 @@ export const SERVICES_VN: Service[] = [
   { id:"silk-printing", title:"In lụa", link:"/services/silk-printing", image:"/pictures/services/silkprinting.png" },
   { id:"consumables", title:"Vật tư tiêu hao", link:"/services/consumables", image:"/pictures/services/consumables.png" },
   { id:"automated-machine", title:"Máy tự động", link:"/services/automated-machine", image:"/pictures/services/machine.png" },
-  { id:"automatic-transport-device", title:"AGV/AMR", link:"https://stivietnam.com/", image:"/pictures/services/agv.jpg" },
+  { id:"automatic-transport-device", title:"AGV/AMR", link:"/services/agv-amr", image:"/pictures/services/agv.jpg" },
   { id:"volunteering", title:"Hoạt động tình nguyện", link:"/services/volunteering", image:"/pictures/services/templeoflit.jpg" },
 ];

@@ -5,7 +5,7 @@ import { SERVICES_JP } from "@/data/homeServices";
 
 const partners = [
   { id: "osg", name: "岡田商事", logo: "/pictures/okada.png",             link: "https://www.okada-syouji.com/" },
-  { id: "goen", name: "Goen System Vietnam", logo: "/pictures/goen.png",  link: "https://goen-sys.vn/" },
+  { id: "goen", name: "Goen System Vietnam", logo: "/pictures/goen.png",  link: "https://sodaisystem.co.jp/" },
   { id: "takeuchi", name: "Takeuchi Hi-Pack Vietnam", logo: "/pictures/takeuchi-hipack.png", link: "https://takeuchi-hp.vn/" },
   { id: "miyazaki", name: "Miyazaki", logo: "/pictures/miyazaki.png",    link: "https://www.miyazaki-ss.com/" },
   { id: "shinwa", name: "進和工業", logo: "/pictures/shinwa.png",        link: "http://shinwa-ind.com/" },
@@ -14,6 +14,7 @@ const partners = [
   { id: "napaco", name: "Napaco", logo: "/pictures/napaco.png",          link: "https://www.napaco.com.vn/" },
   { id: "sti", name: "STI", logo: "/pictures/stivn.png",                 link: "https://stivietnam.com/" },
   { id: "Ohara", name: "OharaPress", logo: "/pictures/ohara-press.png",  link: "http://www.oharavietnam.com/" },
+  { id: "aks", name: "AKS VINA", logo: "/pictures/aks.png",              link: "https://aksvina.com.vn/" },
 ];
 
 export default function Home() {
